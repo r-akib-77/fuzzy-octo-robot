@@ -3,7 +3,7 @@
 A hand-built, game-style portfolio: you walk around a pixel-art house and night
 garden and "meet" the content as interactive objects. Every panel (About, Skills,
 Projects, Achievements, Blog, Resume, Contact) is opened by walking to a hotspot,
-pressing **E**, clicking its label in the world, using the bottom navbar (desktop)
+pressing **E**, clicking its label in the world,     using the bottom navbar (desktop)
 or the ☰ menu (mobile), or via the **View Map** modal.
 
 Everything — the world, the characters, the map artwork, the screens on the
