@@ -110,8 +110,8 @@ preference. No server, no analytics, no tracking.
 Both serve pure static files; nothing to configure. Your project URLs
 (`Kickzone`, `Jersey Store Demo`, `Forme Studio`, `Scentora`) already point to
 their live `*.pages.dev` hosts, and “View All Projects” links to
-`https://rakib-builds.pages.dev/`.
-
+`https://rakib-builds.pages.dev/`    .
+ 
 ## Browser support
 
 Evergreen Chrome / Edge / Firefox / Safari. Uses Canvas 2D, `localStorage`,
