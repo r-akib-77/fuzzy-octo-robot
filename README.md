@@ -3,7 +3,7 @@
 A hand-built, game-style portfolio: you walk around a pixel-art house and night
 garden and "meet" the content as interactive objects. Every panel (About, Skills,
 Projects, Achievements, Blog, Resume, Contact) is opened by walking to a hotspot,
-pressing **E**, clicking its label in the world,     using the bottom navbar (desktop)
+pressing **E**, clicking its label in the world, using the bottom navbar (desktop)
 or the ☰ menu (mobile), or via the **View Map** modal.
 
 Everything — the world, the characters, the map artwork, the screens on the
@@ -12,27 +12,29 @@ assets, no frameworks, no build step**. It is plain HTML + CSS + ES6 JavaScript.
 
 ---
 
+hello guysssssssssssss
+
 ## Run it
 
 Static files only — no build, no dependencies.
 
-| Option | How |
-| --- | --- |
-| **Double-click** | Open `index.html` in any modern browser (`file://` works — everything is classic scripts; only the optional resume check uses `fetch`, and it fails gracefully offline). |
-| **Local server (recommended)** | `python -m http.server 8000` or `npx serve .` in this folder, then open `http://localhost:8000/` |
+| Option                         | How                                                                                                                                                                      |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Double-click**               | Open `index.html` in any modern browser (`file://` works — everything is classic scripts; only the optional resume check uses `fetch`, and it fails gracefully offline). |
+| **Local server (recommended)** | `python -m http.server 8000` or `npx serve .` in this folder, then open `http://localhost:8000/`                                                                         |
 
 Note: two `?`-query deep links exist (`?panel=skills`, `?modal=map`) and are
 harmless; they also make automated screenshot testing possible.
 
 ## Controls
 
-| Action | Desktop | Mobile |
-| --- | --- | --- |
-| Walk | `W A S D` / arrow keys (diagonals normalized) | virtual d-pad, bottom-left |
-| Interact | `E` near a glowing hotspot or click any label | ✋ button, bottom-right |
-| Close panel | `Esc` or ✕ | ✕ |
-| Warp | `View Map` → tap a pin or legend chip | same, from ☰ menu |
-| Sound / Fullscreen / Help | top-right buttons | top-right buttons |
+| Action                    | Desktop                                       | Mobile                     |
+| ------------------------- | --------------------------------------------- | -------------------------- |
+| Walk                      | `W A S D` / arrow keys (diagonals normalized) | virtual d-pad, bottom-left |
+| Interact                  | `E` near a glowing hotspot or click any label | ✋ button, bottom-right    |
+| Close panel               | `Esc` or ✕                                    | ✕                          |
+| Warp                      | `View Map` → tap a pin or legend chip         | same, from ☰ menu         |
+| Sound / Fullscreen / Help | top-right buttons                             | top-right buttons          |
 
 Sound is **off by default** (browser policy) and remembered in `localStorage`.
 Hearts/XP/Lv are game decorations, not real stats — noted in the Help modal.
@@ -89,32 +91,34 @@ preference. No server, no analytics, no tracking.
 
 ## Honesty policy in the demo content
 
-* Blog posts are clearly labeled **Sample** and the panel explains where to
+- Blog posts are clearly labeled **Sample** and the panel explains where to
   replace them (`scripts/data.js` → `blog`).
-* Contact links are marked **PLACEHOLDER** chips until replaced.
-* Achievements claim nothing about real work: game-related badges unlock by
+- Contact links are marked **PLACEHOLDER** chips until replaced.
+- Achievements claim nothing about real work: game-related badges unlock by
   playing, and the Achievements panel says so.
 
 ## Deploying
 
 **Cloudflare Pages**
+
 1. Push this folder to a GitHub repo (no build).
-2. Cloudflare dashboard → *Workers & Pages* → *Create* → *Pages* → *Connect to Git*
+2. Cloudflare dashboard → _Workers & Pages_ → _Create_ → _Pages_ → _Connect to Git_
    — pick the repo, **build command: (none), output directory: `/`** → Deploy.
 3. Or CLI: `npx wrangler pages deploy .`
 
 **GitHub Pages**
+
 1. Push the files to a repo.
-2. Repo → *Settings* → *Pages* → *Source: Deploy from a branch* → `main` / `(root)`.
+2. Repo → _Settings_ → _Pages_ → _Source: Deploy from a branch_ → `main` / `(root)`.
 
 Both serve pure static files; nothing to configure. Your project URLs
 (`Kickzone`, `Jersey Store Demo`, `Forme Studio`, `Scentora`) already point to
 their live `*.pages.dev` hosts, and “View All Projects” links to
-`https://rakib-builds.pages.dev/`    .
- 
+`https://rakib-builds.pages.dev/` .
+
 ## Browser support
 
 Evergreen Chrome / Edge / Firefox / Safari. Uses Canvas 2D, `localStorage`,
-WebAudio, CSS grid/env(safe-area-inset-*) and `:has`-free styling. Tested
+WebAudio, CSS grid/env(safe-area-inset-\*) and `:has`-free styling. Tested
 viewports: ≥900px desktop fit-camera layout; 430/390/320px touch layout with
 notch-safe areas; landscape touch keeps the d-pad above the screen edge.
